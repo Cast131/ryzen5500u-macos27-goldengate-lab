@@ -1,0 +1,15 @@
+.DS_Store
+*.log
+opencore-*.txt
+*.bak*
+*PRE_LIBERATOR*
+*.tar
+*.tar.gz
+*.zip
+*.kc
+*.efi
+Kexts/
+KernelCollections/
+receipt.json
+plan.json
+generated/
